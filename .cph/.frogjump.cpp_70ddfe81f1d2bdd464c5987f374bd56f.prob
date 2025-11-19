@@ -1,0 +1,1 @@
+{"name":"Local: frogjump","url":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\frogjump.cpp","tests":[{"id":1763334133365,"input":"4\n3 0 1 2\n1 1 1 0\n1 0 1 0\n1 0 0 0\n1 0 0 0","output":"4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\frogjump.cpp","group":"local","local":true}

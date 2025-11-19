@@ -1,0 +1,1 @@
+{"name":"Local: string_comp","url":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\string_comp.cpp","tests":[{"id":1763253620843,"input":"a2b10c3a4d1","output":"a 6 b 10 c 3 d 1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\string_comp.cpp","group":"local","local":true}

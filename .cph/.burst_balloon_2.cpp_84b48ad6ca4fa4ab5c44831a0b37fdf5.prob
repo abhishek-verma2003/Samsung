@@ -1,0 +1,1 @@
+{"name":"Local: burst_balloon_2","url":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\burst_balloon_2.cpp","tests":[{"id":1763107961590,"input":"4\n3 1 5 8","output":"167"},{"id":1763107981688,"input":"2\n1 5","output":"10"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\burst_balloon_2.cpp","group":"local","local":true}

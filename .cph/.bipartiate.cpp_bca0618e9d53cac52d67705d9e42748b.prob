@@ -1,0 +1,1 @@
+{"name":"Local: bipartiate","url":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\bipartiate.cpp","tests":[{"id":1763073606324,"input":"4 4\n0 3\n1 2 \n3 2\n0 2","output":"-1"},{"id":1763073892118,"input":"3 2\n0 1\n1 2","output":"0 2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\bipartiate.cpp","group":"local","local":true}

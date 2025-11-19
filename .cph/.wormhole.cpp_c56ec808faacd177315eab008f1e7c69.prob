@@ -1,0 +1,1 @@
+{"name":"Local: wormhole","url":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\wormhole.cpp","tests":[{"id":1763405760962,"input":"1\n3\n0 0 100 100\n1 2 120 120 16\n2 5 120 100 21\n6 8 150 180 16","output":"48"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Abhishek\\Coding\\SAMSUNG\\wormhole.cpp","group":"local","local":true}
